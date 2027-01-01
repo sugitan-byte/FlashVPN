@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "release_notes": "Initial FlashVPN 6-protocol server config",
-  "updated_at": "2027-01-01T09:00:06.574425Z",
+  "updated_at": "2027-01-01T09:44:36.973159Z",
   "dns_defaults": {
     "mode": "doh",
     "dohUrl": "https://dns.google/dns-query",
@@ -10,6 +10,45 @@
     "udpDns": "8.8.8.8:53"
   },
   "servers": [
+    {
+      "id": "srv_1798796671998514",
+      "name": "V2ray",
+      "host": "170.114.45.229",
+      "flag": "sg",
+      "max_users": 200,
+      "native_singbox": {
+        "protocol_type": "vless",
+        "server": "170.114.45.229",
+        "port": 443,
+        "outbound": {
+          "type": "vless",
+          "tag": "proxy",
+          "server": "170.114.45.229",
+          "server_port": 443,
+          "uuid": "35db4950-bfca-4402-a015-b21f1d8689ff",
+          "tls": {
+            "enabled": true,
+            "server_name": "game.ooreedoo.click",
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ],
+            "utls": {
+              "enabled": true,
+              "fingerprint": "chrome"
+            }
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/api",
+            "headers": {
+              "Host": "game.ooreedoo.click"
+            }
+          }
+        },
+        "raw_uri": "vless://35db4950-bfca-4402-a015-b21f1d8689ff@170.114.45.229:443?path=%2Fapi&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&host=game.ooreedoo.click&fp=chrome&type=ws&allowInsecure=0&sni=game.ooreedoo.click#100NoExp"
+      }
+    },
     {
       "id": "srv_1798793969511225",
       "name": "BunnyX (74.208.147.165)",
