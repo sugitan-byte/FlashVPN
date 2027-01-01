@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "1.0.3",
+  "version": "1.0.4",
   "release_notes": "Initial FlashVPN 6-protocol server config",
-  "updated_at": "2027-01-01T09:44:36.973159Z",
+  "updated_at": "2027-01-01T10:27:05.225700Z",
   "dns_defaults": {
     "mode": "doh",
     "dohUrl": "https://dns.google/dns-query",
