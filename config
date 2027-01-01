@@ -1,1 +1,96 @@
-
+{
+  "schema": 1,
+  "version": "1.0.2",
+  "release_notes": "Initial FlashVPN 6-protocol server config",
+  "updated_at": "2027-01-01T09:00:06.574425Z",
+  "dns_defaults": {
+    "mode": "doh",
+    "dohUrl": "https://dns.google/dns-query",
+    "dotHost": "dns.google:853",
+    "udpDns": "8.8.8.8:53"
+  },
+  "servers": [
+    {
+      "id": "srv_1798793969511225",
+      "name": "BunnyX (74.208.147.165)",
+      "host": "74.208.147.165",
+      "flag": "sg",
+      "max_users": 200,
+      "online_url": "http://74.208.147.165:8089/online.json",
+      "naive": {
+        "v": 1,
+        "proto": "naive",
+        "host": "navie.ooreedoo.click",
+        "port": 443,
+        "username": "naiveuser",
+        "password": "8cc7da6e406cd29ea0459b1a5e5d7422",
+        "protocol": "https",
+        "padding": true,
+        "name": "Naive navie.ooreedoo.click"
+      },
+      "stealth": {
+        "v": "v2",
+        "h": "74.208.147.165",
+        "p": 8443,
+        "t": "2fcf6af5d2597f4e69f5ca6d18004333",
+        "sni": "trueapp-insufficient.true.th",
+        "fm": "h2_json",
+        "pm": "adaptive",
+        "rot": 120,
+        "hb": 10,
+        "br": "socks5",
+        "tls": true,
+        "mux": true,
+        "cdn": false
+      },
+      "quic": {
+        "v": 1,
+        "proto": "phantom-quic",
+        "host": "74.208.147.165",
+        "port": 8444,
+        "token": "1020a565bf3458601164e4c5678224003499f7ca6db660fe",
+        "sni": "trueapp-insufficient.true.th",
+        "cipher": "chacha20",
+        "heartbeat": 10,
+        "name": "Phantom-QUIC 74.208.147.165"
+      },
+      "ziudp": {
+        "v": 1,
+        "proto": "ziudp",
+        "host": "74.208.147.165",
+        "port": 5667,
+        "ports": "6000-19999",
+        "obfs": "zivpn",
+        "password": "d5475cf4d02e",
+        "up_mbps": 100,
+        "down_mbps": 100
+      },
+      "icmp": {
+        "v": 1,
+        "proto": "icmp",
+        "host": "74.208.147.165",
+        "remote_port": 22,
+        "ptunnel_pass": "1862c30cffb67fd467859c19",
+        "ssh_user": "icmptunnel",
+        "ssh_pass": "28cf8e4d0131785ec065988b",
+        "chain_mode": "ssh",
+        "unprivileged": true,
+        "udp_fallback": true,
+        "name": "ICMP 74.208.147.165"
+      },
+      "dns": {
+        "v": 1,
+        "proto": "dns",
+        "host": "74.208.147.165",
+        "ns_domain": "t.navie.ooreedoo.click",
+        "pubkey": "1a7ba4cc81ab52feb8abd16f1cb211a8b25e2d778c7e27d7ee2630dfc5ef647c",
+        "ssh_user": "dnstunnel",
+        "ssh_pass": "71c6cf83c79d082d",
+        "ssh_port": 22,
+        "doh_url": "https://dns.google.com/dns-query",
+        "dot_host": "dns.google:853",
+        "udp_dns": "8.8.8.8:53"
+      }
+    }
+  ]
+}
